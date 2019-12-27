@@ -1,5 +1,5 @@
-Sampler
-Sequencer
-Preset sequences
-Themed samples
-User auth?
+* Sampler
+* Sequencer
+* Preset sequences
+* Themed samples
+* User auth?
