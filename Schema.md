@@ -37,7 +37,7 @@
         type: Number,
         required: true,
         default: 0
-    },
+    }
 }
 ```
 
@@ -59,6 +59,21 @@
         type: Number,
         required: true,
         default: 11
+    }
+}
+```
+
+## themes
+```
+{
+    name: {
+        type: String,
+        required: true
     },
+    samples: {
+        type: [SampleSchema],
+        required: true,
+        default: []
+    }
 }
 ```
