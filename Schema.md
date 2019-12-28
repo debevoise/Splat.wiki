@@ -19,10 +19,14 @@
 
 ```
 {
-    samples: {
-        type: [SampleSchema],
+    pattern: {
+        type: Array,
         required: true,
-        default: [null, null, null, null, null, null, null, null]
+        default: [false, false, false, false, false, false, false, false]
+    },
+    sample: {
+        type: SampleSchema,
+        required: true
     },
     volume: {
         type: Number,
@@ -46,7 +50,7 @@
         required: true,
         default: [null, null, null, null, null, null, null, null]
     },
-    bpm: {
+    tempo: {
         type: Number,
         required: true,
         default: 120
