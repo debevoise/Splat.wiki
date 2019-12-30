@@ -1,0 +1,1 @@
+Splat depends heavily on html audio playback and, consequently, demands significant logic to control when and how samples are played over time. Timing sequencer playback adjusting bpm will also require extra attention to detail. 
