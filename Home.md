@@ -8,3 +8,5 @@ Welcome to the Splat wiki!
 * [Sample State](https://github.com/debevoise/Splat/wiki/Sample-State)
 * [Frontend Routes](https://github.com/debevoise/Splat/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/debevoise/Splat/wiki/Backend-Routes)
+* [Technologies and Technical Challenges](https://github.com/debevoise/Splat/wiki/Technologies-and-Technical-Challenges)
+* [Background and Overview](https://github.com/debevoise/Splat/wiki/Background-and-Overview)
