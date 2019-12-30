@@ -29,11 +29,6 @@ Schema Only
         type: Boolean,
         default: [false, false, false, false, false, false, false, false]
     }],
-    sample: {
-        type: Schema.Types.ObjectId,
-        ref: 'Sample',
-        required: true,
-    },
     volume: {
         type: Number,
         default: 11
